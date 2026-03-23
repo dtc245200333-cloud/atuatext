@@ -1,0 +1,9 @@
+Sử dụng GitHub
+Bước 1: Đăng ký tài khoản, đăng nhập vào Github
+Bước 2: Tạo kho mã nguồn & làm việc trên kho.
+Lưu ý:
+◦ Có thể chọn loại kho công khai (public – source code) hoặc
+riêng tư (private - chỉ cho những người được cấp quyền).
+◦ Địa chỉ URL của kho sau khi tạo có định dạng:
+https://github.com/$user-name/$repository
+Trường Đại học Công nghệ thông tin & Truyền thông – Đại học Thái Nguyên.
